@@ -4,14 +4,18 @@ Working state of PromptBrush, for picking the project up cold. See
 [ARCHITECTURE.md](ARCHITECTURE.md) for how it is built and [HISTORY.md](HISTORY.md) for
 why.
 
+Kept current as work lands: if a change makes something on this page wrong, the change
+isn't finished until the page says so.
+
 ## Status
 
 Feature-complete v2.1, **builds clean, self-test passing, not yet exercised against the
-live API in its current form.**
+live API in its current form.** Build and self-test last confirmed 2026-08-08.
 
-- Repo: `~/Code/GitHub/AdamCoulterOz/prompt-brush` — git initialised, **zero commits**,
-  everything untracked. Committing is the obvious first move.
-- ~1,300 lines of Swift across 9 files, no third-party dependencies.
+- Repo: `~/Code/GitHub/AdamCoulterOz/prompt-brush`, on `main`, working tree clean and in
+  sync with `origin` (`github.com/AdamCoulterOz/prompt-brush`). One commit so far:
+  `ca9b63d` — *Initial commit — PromptBrush v2.1*.
+- 1,313 lines of Swift across 9 files, no third-party dependencies.
 - Swift 6.4 toolchain, `swift-tools-version: 5.9`, targets macOS 14+.
 
 ```sh
